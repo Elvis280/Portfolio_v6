@@ -114,7 +114,7 @@ export function ProjectsSection() {
       id="work"
       data-theme="dark"
       aria-labelledby="work-heading"
-      className="theme-dark relative flex min-h-svh flex-col justify-between overflow-x-clip bg-[#070709] pt-10 pb-[var(--nav-clearance)] lg:h-svh lg:overflow-hidden lg:pt-8 lg:pb-[calc(var(--nav-collapsed-height)+var(--nav-bottom-offset)+1.25rem)]"
+      className="theme-dark atmosphere-work relative flex min-h-svh flex-col justify-between overflow-x-clip bg-[var(--surface-dark)] pt-10 pb-[var(--nav-clearance)] lg:h-svh lg:overflow-hidden lg:pt-8 lg:pb-[calc(var(--nav-collapsed-height)+var(--nav-bottom-offset)+1.25rem)]"
     >
       {/* Semantic bracketed section title */}
       <Container className="relative z-10 shrink-0 pt-2">
@@ -167,7 +167,7 @@ export function ProjectsSection() {
                             transitionDelay: isActive ? "40ms" : "0ms",
                           }}
                         >
-                          <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-[#3b82f6]/25 bg-[#0b0e14] p-2 sm:h-14 sm:w-14">
+                          <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-[var(--accent-lavender)]/25 bg-[var(--surface-dark-elevated)] p-2 sm:h-14 sm:w-14">
                             <ProjectLogoMark
                               variant={project.plateVariant}
                               className="h-full w-full"
@@ -220,7 +220,7 @@ export function ProjectsSection() {
                           transitionDelay: isActive ? "190ms" : "0ms",
                         }}
                       >
-                        <p className="font-mono text-[12px] font-medium text-[#60a5fa]">
+                        <p className="font-mono text-[12px] font-medium text-[var(--accent-violet-bright)]">
                           About
                         </p>
 
@@ -233,7 +233,7 @@ export function ProjectsSection() {
                             <span key={tech} className="inline-flex items-center gap-1.5">
                               <span
                                 aria-hidden="true"
-                                className="h-1 w-1 rounded-full bg-[#3b82f6]/80"
+                                className="h-1 w-1 rounded-full bg-[var(--accent-violet)]/80"
                               />
                               <span>{tech}</span>
                             </span>
@@ -246,11 +246,11 @@ export function ProjectsSection() {
                               href={project.liveUrl}
                               target="_blank"
                               rel="noopener noreferrer"
-                              className="inline-flex items-center gap-2 border-b border-[#E8EDF5]/35 pb-1 text-[13px] font-medium text-[#E8EDF5] transition-colors hover:border-[#60a5fa] hover:text-[#60a5fa]"
+                              className="inline-flex items-center gap-2 border-b border-[var(--ink-dark)]/30 pb-1 text-[13px] font-medium text-[var(--ink-dark)] transition-colors hover:border-[var(--accent-violet-bright)] hover:text-[var(--accent-violet-bright)]"
                             >
                               <span>Live demo</span>
                               <ArrowUpRight
-                                className="h-3.5 w-3.5 text-[#60a5fa]"
+                                className="h-3.5 w-3.5 text-[var(--accent-violet-bright)]"
                                 strokeWidth={1.5}
                                 aria-hidden="true"
                               />
@@ -261,7 +261,7 @@ export function ProjectsSection() {
                               href={project.repoUrl}
                               target="_blank"
                               rel="noopener noreferrer"
-                              className="inline-flex items-center gap-1.5 border-b border-[#E8EDF5]/20 pb-1 text-[13px] font-medium text-[#8793A5] transition-colors hover:border-[#60a5fa] hover:text-[#E8EDF5]"
+                              className="inline-flex items-center gap-1.5 border-b border-[var(--ink-dark)]/20 pb-1 text-[13px] font-medium text-[var(--ink-dark-muted)] transition-colors hover:border-[var(--accent-violet-bright)] hover:text-[var(--ink-dark)]"
                             >
                               <span>GitHub</span>
                               <ArrowUpRight

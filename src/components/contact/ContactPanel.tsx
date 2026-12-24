@@ -69,9 +69,9 @@ const ALL_SOCIALS: SocialItem[] = [...LEFT_SOCIALS, ...RIGHT_SOCIALS];
 export function ContactHeadline({ className = "" }: { className?: string }) {
   return (
     <div className={`flex flex-col items-center text-center text-[#E8EDF5] ${className}`}>
-      <h2 className="text-[clamp(2.25rem,4.4vw,3.75rem)] font-normal leading-[1.02] tracking-[-0.03em] text-[#E8EDF5]">
+      <h2 className="text-[clamp(2.25rem,4.4vw,3.75rem)] font-normal leading-[1.02] tracking-[-0.03em] text-[var(--ink-dark)]">
         Let&apos;s build what&apos;s{" "}
-        <span className="font-medium text-[#00A3FF]">next</span>
+        <span className="font-medium text-[var(--accent-violet-bright)]">next</span>
       </h2>
     </div>
   );
@@ -110,15 +110,15 @@ export function ContactSocialRail({
           >
             <span
               aria-hidden="true"
-              className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#00A3FF]/80 transition-colors duration-150 group-hover:bg-[#00A3FF]"
+              className="h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--accent-violet-bright)]/80 transition-colors duration-150 group-hover:bg-[var(--accent-violet-bright)]"
             />
             <Icon
-              className="h-4 w-4 shrink-0 text-[#E8EDF5]/80 transition-colors duration-150 group-hover:text-[#00A3FF]"
+              className="h-4 w-4 shrink-0 text-[var(--ink-dark)]/80 transition-colors duration-150 group-hover:text-[var(--accent-violet-bright)]"
               aria-hidden="true"
             />
             <span>{label}</span>
             <ArrowUpRight
-              className="h-3.5 w-3.5 shrink-0 text-[#00A3FF]/75 transition-[color,transform] duration-150 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-[#00A3FF]"
+              className="h-3.5 w-3.5 shrink-0 text-[var(--accent-lavender)]/75 transition-[color,transform] duration-150 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-[var(--accent-violet-bright)]"
               aria-hidden="true"
             />
           </a>
@@ -158,11 +158,11 @@ export function ContactSocialRail({
             y2="220"
             gradientUnits="userSpaceOnUse"
           >
-            <stop offset="0%" stopColor="#087BFF" stopOpacity="0" />
-            <stop offset="20%" stopColor="#087BFF" stopOpacity="0.65" />
-            <stop offset="50%" stopColor="#00A3FF" stopOpacity="0.95" />
-            <stop offset="80%" stopColor="#087BFF" stopOpacity="0.65" />
-            <stop offset="100%" stopColor="#087BFF" stopOpacity="0" />
+            <stop offset="0%" stopColor="#8b5cf6" stopOpacity="0" />
+            <stop offset="20%" stopColor="#8b5cf6" stopOpacity="0.65" />
+            <stop offset="50%" stopColor="#c4b5fd" stopOpacity="0.95" />
+            <stop offset="80%" stopColor="#8b5cf6" stopOpacity="0.65" />
+            <stop offset="100%" stopColor="#8b5cf6" stopOpacity="0" />
           </linearGradient>
         </defs>
         <path
@@ -172,12 +172,12 @@ export function ContactSocialRail({
           strokeLinecap="round"
         />
         {/* Glowing nodes embedded directly on the brace curve */}
-        <circle cx="16" cy="40" r="6" fill="#00A3FF" fillOpacity="0.18" />
-        <circle cx="16" cy="40" r="3.2" fill="#00A3FF" />
-        <circle cx="4" cy="110" r="7" fill="#00A3FF" fillOpacity="0.22" />
-        <circle cx="4" cy="110" r="3.6" fill="#00A3FF" />
-        <circle cx="16" cy="180" r="6" fill="#00A3FF" fillOpacity="0.18" />
-        <circle cx="16" cy="180" r="3.2" fill="#00A3FF" />
+        <circle cx="16" cy="40" r="6" fill="#a78bfa" fillOpacity="0.18" />
+        <circle cx="16" cy="40" r="3.2" fill="#c4b5fd" />
+        <circle cx="4" cy="110" r="7" fill="#a78bfa" fillOpacity="0.22" />
+        <circle cx="4" cy="110" r="3.6" fill="#c4b5fd" />
+        <circle cx="16" cy="180" r="6" fill="#a78bfa" fillOpacity="0.18" />
+        <circle cx="16" cy="180" r="3.2" fill="#c4b5fd" />
       </svg>
 
       {list.map(({ label, href, icon: Icon, external, download }, idx) => (
@@ -187,16 +187,16 @@ export function ContactSocialRail({
           target={external ? "_blank" : undefined}
           rel={external ? "noopener noreferrer" : undefined}
           download={download || undefined}
-          className={`group relative flex h-[24px] w-fit items-center gap-2.5 text-[#E8EDF5]/90 transition-all duration-200 hover:text-white ${
+          className={`group relative flex h-[24px] w-fit items-center gap-2.5 text-[var(--ink-dark)]/90 transition-[color,transform] duration-200 hover:text-white ${
             braceOffsets[idx] ?? ""
           } ${
             isRight
-              ? "flex-row-reverse hover:-translate-x-1.5"
-              : "flex-row hover:translate-x-1.5"
+              ? "flex-row-reverse hover:-translate-x-1"
+              : "flex-row hover:translate-x-1"
           }`}
         >
           <Icon
-            className="h-[18px] w-[18px] shrink-0 text-[#E8EDF5]/82 transition-all duration-200 group-hover:text-[#00A3FF] group-hover:drop-shadow-[0_0_8px_rgba(0,163,255,0.65)]"
+            className="h-[18px] w-[18px] shrink-0 text-[var(--ink-dark)]/82 transition-colors duration-200 group-hover:text-[var(--accent-violet-bright)]"
             aria-hidden="true"
           />
 
@@ -205,7 +205,7 @@ export function ContactSocialRail({
           </span>
 
           <ArrowUpRight
-            className="h-4 w-4 shrink-0 text-[#00A3FF]/75 transition-all duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-[#00A3FF]"
+            className="h-4 w-4 shrink-0 text-[var(--accent-lavender)]/75 transition-[color,transform] duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-[var(--accent-violet-bright)]"
             aria-hidden="true"
           />
         </a>
@@ -245,7 +245,7 @@ export function ContactEmailCapsule({
 
   return (
     <div
-      className={`pointer-events-auto relative inline-flex w-full max-w-full items-center justify-between gap-2.5 rounded-full border border-[#087BFF]/45 bg-[#0B111B]/86 px-4 py-2.5 text-[#E8EDF5] backdrop-blur-md transition-colors duration-150 hover:border-[#00A3FF]/75 sm:w-auto sm:px-5 sm:py-2.5 ${className}`}
+      className={`pointer-events-auto relative inline-flex w-full max-w-full items-center justify-between gap-2.5 rounded-full border border-[var(--accent-lavender)]/35 bg-[var(--gd-03-midnight)]/80 px-4 py-2.5 text-[var(--ink-dark)] backdrop-blur-md transition-colors duration-150 hover:border-[var(--accent-violet-bright)]/70 sm:w-auto sm:px-5 sm:py-2.5 ${className}`}
     >
       {/* Email link opening default mail client via mailto: */}
       <a
@@ -253,11 +253,11 @@ export function ContactEmailCapsule({
         className="group inline-flex min-w-0 items-center gap-3 pr-2 transition-colors duration-150 hover:text-white"
       >
         <Mail
-          className="h-4 w-4 shrink-0 text-[#00A3FF]"
+          className="h-4 w-4 shrink-0 text-[var(--accent-violet-bright)]"
           strokeWidth={1.5}
           aria-hidden="true"
         />
-        <span className="truncate text-[13px] font-medium text-[#E8EDF5] sm:text-[14px]">
+        <span className="truncate text-[13px] font-medium text-[var(--ink-dark)] sm:text-[14px]">
           {PROFILE.email}
         </span>
       </a>
@@ -265,7 +265,7 @@ export function ContactEmailCapsule({
       {/* Thin vertical divider */}
       <span
         aria-hidden="true"
-        className="h-4 w-px shrink-0 bg-[#E8EDF5]/18"
+        className="h-4 w-px shrink-0 bg-[var(--ink-dark)]/18"
       />
 
       {/* Copy-to-clipboard icon control */}
@@ -277,7 +277,7 @@ export function ContactEmailCapsule({
             ? "Email copied to clipboard"
             : `Copy email address ${PROFILE.email}`
         }
-        className="group inline-flex shrink-0 cursor-pointer items-center gap-1.5 rounded-full px-1.5 py-0.5 text-[#00A3FF] transition-colors duration-150 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#00A3FF]/70"
+        className="group inline-flex shrink-0 cursor-pointer items-center gap-1.5 rounded-full px-1.5 py-0.5 text-[var(--accent-violet-bright)] transition-colors duration-150 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent-violet-bright)]/70"
       >
         {copied ? (
           <>

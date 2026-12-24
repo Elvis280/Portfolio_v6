@@ -29,9 +29,10 @@ function ArchiveCardContent({
   return (
     <article
       id={exhibit.id}
-      className="relative flex h-full w-full flex-col overflow-hidden rounded-2xl border bg-[#090b10] shadow-[0_24px_64px_rgba(0,0,0,0.72)] lg:grid lg:grid-cols-12 lg:items-stretch"
+      className="relative flex h-full w-full flex-col overflow-hidden rounded-2xl border shadow-[var(--shadow-cosmic-card)] lg:grid lg:grid-cols-12 lg:items-stretch"
       style={{
         borderColor: exhibit.accentBorder,
+        background: exhibit.surfaceGradient,
       }}
     >
       {/* Left editorial details */}
@@ -155,21 +156,21 @@ function ArchiveCardContent({
             />
           </div>
         ) : (
-          /* Honest minimal CarbonTwin placeholder until the real screenshot is supplied */
-          <div className="relative flex h-full min-h-[200px] w-full flex-col items-center justify-center gap-4 overflow-hidden rounded-xl border border-dashed border-[#22d3ee]/30 bg-[#070a0f]">
+          /* Honest minimal CarbonTwin placeholder unified under Galaxy Dreams palette */
+          <div className="relative flex h-full min-h-[200px] w-full flex-col items-center justify-center gap-4 overflow-hidden rounded-xl border border-dashed border-[var(--accent-lavender)]/28 bg-[var(--surface-dark)]/80">
             <div
               aria-hidden="true"
               className="pointer-events-none absolute inset-0 opacity-[0.12]"
               style={{
                 backgroundImage:
-                  "radial-gradient(rgba(34,211,238,0.65) 1px, transparent 1px)",
+                  "radial-gradient(oklch(0.74 0.09 306 / 0.65) 1px, transparent 1px)",
                 backgroundSize: "26px 26px",
               }}
             />
-            <span className="relative font-mono text-[12px] text-[#22d3ee]">
+            <span className="relative font-mono text-[12px] text-[var(--accent-lavender)]">
               CarbonTwin · Exhibit 03
             </span>
-            <span className="relative max-w-xs text-center text-[13px] text-[#8793A5]">
+            <span className="relative max-w-xs text-center text-[13px] text-[var(--ink-dark-muted)]">
               Awaiting application screenshot
             </span>
           </div>
@@ -391,7 +392,7 @@ export function ArchiveIndex() {
       id="additional-work"
       data-theme="dark"
       aria-labelledby="additional-work-heading"
-      className="theme-dark relative bg-[#070709] text-[#E8EDF5]"
+      className="theme-dark atmosphere-archive relative bg-[var(--surface-dark)] text-[var(--ink-dark)]"
     >
       {/* Shared subtle cosmic starfield (zero colored corner washes) */}
       <div

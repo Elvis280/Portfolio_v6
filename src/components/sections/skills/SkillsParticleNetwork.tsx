@@ -1,6 +1,5 @@
 "use client";
 
-import Image from "next/image";
 import { useEffect, useMemo, useRef, useState, type RefObject } from "react";
 import { Canvas, useFrame, useThree } from "@react-three/fiber";
 import * as THREE from "three";
@@ -375,23 +374,10 @@ export function SkillsParticleNetwork({
       onPointerLeave={handlePointerLeave}
       className="relative h-full w-full overflow-hidden bg-[#070709]"
     >
-      {/* About section exact background: #080808 + dimmed hero-bg.webp (0.22) + cool cosmic rim aura */}
-      <Image
-        src="/images/hero-bg.webp"
-        alt=""
-        fill
-        sizes="100vw"
-        aria-hidden="true"
-        className="pointer-events-none z-0 scale-105 object-cover object-center opacity-[0.22]"
-      />
-
+      {/* Shared Galaxy Dreams CSS atmosphere (replaces hero-bg.webp) */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 z-0"
-        style={{
-          background:
-            "radial-gradient(ellipse 52% 60% at 72% 48%, rgba(124, 181, 255, 0.14), transparent 72%), radial-gradient(ellipse 40% 42% at 24% 58%, rgba(57, 139, 255, 0.08), transparent 70%)",
-        }}
+        className="atmosphere-skills pointer-events-none absolute inset-0 z-0"
       />
 
       {/* Seamless obsidian top/bottom vignette blending into About & Projects */}
@@ -400,7 +386,7 @@ export function SkillsParticleNetwork({
         className="pointer-events-none absolute inset-0 z-0"
         style={{
           background:
-            "linear-gradient(180deg, rgba(8,8,8,0.5) 0%, rgba(8,8,8,0) 24%, rgba(8,8,8,0) 76%, #070709 100%)",
+            "linear-gradient(180deg, rgba(7,7,9,0.55) 0%, rgba(7,7,9,0) 24%, rgba(7,7,9,0) 76%, #070709 100%)",
         }}
       />
 

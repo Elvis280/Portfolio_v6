@@ -270,28 +270,23 @@ export function HeroAboutStage() {
         <div
           className="sticky top-0 z-0 h-svh w-full overflow-hidden"
         >
-          {/* Hero nebula background image */}
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
+          {/* Galaxy Dreams cosmic atmosphere (replaces hero-bg.webp) */}
+          <div
             ref={bgImageRef}
-            src="/images/hero-bg.webp"
-            alt=""
-            className="h-full w-full object-cover object-center opacity-85 will-change-[opacity,transform]"
+            aria-hidden="true"
+            className="atmosphere-hero h-full w-full opacity-95 will-change-[opacity,transform]"
           />
 
           {/* Soft dimming veil that deepens smoothly as About enters */}
           <div
             ref={darkScrimRef}
-            className="absolute inset-0 bg-[#080808] opacity-15 will-change-[opacity]"
+            className="absolute inset-0 bg-[var(--surface-dark)] opacity-15 will-change-[opacity]"
           />
 
-          {/* Cosmic rim aura */}
+          {/* Cosmic violet & lavender rim aura */}
           <div
-            className="absolute inset-0"
-            style={{
-              background:
-                "radial-gradient(ellipse 52% 60% at 72% 48%, rgba(124, 181, 255, 0.14), transparent 72%), radial-gradient(ellipse 40% 42% at 24% 58%, rgba(57, 139, 255, 0.08), transparent 70%)",
-            }}
+            aria-hidden="true"
+            className="atmosphere-about absolute inset-0"
           />
 
           {/* Subtle monochrome film grain */}
@@ -389,67 +384,70 @@ export function HeroAboutStage() {
                       </span>
                     </div>
 
-                    {/* Two-line bold heading matching test.png */}
+                    {/* Two-line heading harmonized to Galaxy Dreams palette */}
                     <h2
                       id="about-heading"
-                      className="mt-6 text-[clamp(2.55rem,4.5vw,3.85rem)] font-bold leading-[0.98] tracking-[-0.03em] text-[#F4F3EF]"
+                      className="mt-6 text-[clamp(2.55rem,4.5vw,3.85rem)] font-bold leading-[0.98] tracking-[-0.03em] text-[var(--ink-dark)]"
                     >
                       Devansh
                       <br />
-                      Sharma<span className="text-[#398BFF]">.</span>
+                      Sharma<span className="text-[var(--accent-violet)]">.</span>
                     </h2>
 
-                    <p className="mt-3 text-sm text-[#F4F3EF]/78 sm:text-[15px]">
+                    <p className="mt-3 text-sm text-[var(--ink-dark-muted)] sm:text-[15px]">
                       Computer Science Engineer · AI &amp; Backend Developer
                     </p>
 
-                    {/* Quoted positioning with electric-blue vertical accent bar */}
-                    <blockquote className="mt-5 border-l-[3px] border-[#398BFF] pl-4 text-[15px] italic leading-relaxed text-[#F4F3EF]/90">
-                      &ldquo;Building intelligent systems and useful digital experiences.&rdquo;
+                    {/* Quoted positioning with cosmic violet accent bar */}
+                    <blockquote className="mt-5 border-l-[3px] border-[var(--accent-violet)] pl-4 text-[15px] leading-relaxed text-[var(--ink-dark)]/90">
+                      &ldquo;Building intelligent systems and useful digital experiences&rdquo;
                     </blockquote>
 
                     {/* Metadata divider row */}
-                    <div className="mt-6 grid grid-cols-1 gap-4 border-t border-[#F4F3EF]/16 pt-5 sm:grid-cols-2">
+                    <div className="mt-6 grid grid-cols-1 gap-4 border-t border-[var(--border-dark)] pt-5 sm:grid-cols-2">
                       <div className="flex items-start gap-2.5">
                         <MapPin
-                          className="mt-0.5 h-4 w-4 shrink-0 text-[#b8d8ff]"
+                          className="mt-0.5 h-4 w-4 shrink-0 text-[var(--accent-lavender)]"
+                          strokeWidth={1.5}
                           aria-hidden="true"
                         />
                         <div>
-                          <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-[#F4F3EF]/55">
-                            BASED IN
+                          <p className="font-mono text-[11px] text-[var(--ink-dark-subtle)]">
+                            Based in
                           </p>
-                          <p className="mt-0.5 text-sm font-medium text-[#F4F3EF]/95">
+                          <p className="mt-0.5 text-sm font-medium text-[var(--ink-dark)]">
                             Lucknow, India
                           </p>
                         </div>
                       </div>
 
-                      <div className="flex items-start gap-2.5 sm:border-l sm:border-[#F4F3EF]/16 sm:pl-4">
+                      <div className="flex items-start gap-2.5 sm:border-l sm:border-[var(--border-dark)] sm:pl-4">
                         <Layers
-                          className="mt-0.5 h-4 w-4 shrink-0 text-[#b8d8ff]"
+                          className="mt-0.5 h-4 w-4 shrink-0 text-[var(--accent-lavender)]"
+                          strokeWidth={1.5}
                           aria-hidden="true"
                         />
                         <div>
-                          <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-[#F4F3EF]/55">
-                            FOCUS
+                          <p className="font-mono text-[11px] text-[var(--ink-dark-subtle)]">
+                            Focus
                           </p>
-                          <p className="mt-0.5 text-sm font-medium text-[#F4F3EF]/95">
+                          <p className="mt-0.5 text-sm font-medium text-[var(--ink-dark)]">
                             AI · Backend · Full-stack
                           </p>
                         </div>
                       </div>
                     </div>
 
-                    {/* Full-width action bar matching test.png */}
+                    {/* Full-width action bar */}
                     <div className="mt-6">
                       <a
                         href="#work"
-                        className="group flex w-full items-center justify-between rounded-xl border border-[#398BFF]/70 bg-[#0d1c34]/65 px-5 py-3 text-sm font-medium text-[#eef5ff] shadow-[0_0_20px_rgba(57,139,255,0.22),inset_0_1px_0_rgba(255,255,255,0.16)] transition-all duration-200 hover:border-[#8bc2ff] hover:bg-[#16315e]/75 hover:shadow-[0_0_28px_rgba(57,139,255,0.42)]"
+                        className="group flex w-full items-center justify-between rounded-xl border border-[var(--accent-violet)]/55 bg-[var(--gd-03-midnight)]/75 px-5 py-3 text-sm font-medium text-[var(--ink-dark)] transition-[background-color,border-color] duration-200 hover:border-[var(--accent-violet-bright)] hover:bg-[var(--gd-05-plum)]/75"
                       >
-                        <span>Explore My Work</span>
+                        <span>Explore my work</span>
                         <ArrowUpRight
-                          className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                          className="h-4 w-4 text-[var(--accent-violet-bright)] transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                          strokeWidth={1.5}
                           aria-hidden="true"
                         />
                       </a>

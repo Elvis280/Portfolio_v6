@@ -94,16 +94,16 @@ export const UNIVERSE_VERTEX_SHADER = /* glsl */ `
     float activeMult = mix(0.2, mix(1.24, 1.85, isBridge), isActive);
     float dimFactor = mix(idleBridgeAlpha, activeMult, hasActive);
 
-    // Morph smoothly from cool blue-white starlight to exact cluster colors (matches PortraitParticles.tsx)
+    // Morph smoothly from cool lavender-white starlight to exact cluster colors (Galaxy Dreams)
     vec3 starTint = mix(
-      vec3(0.92, 0.95, 1.0),
-      vec3(0.45, 0.70, 1.0),
+      vec3(0.95, 0.94, 0.98),
+      vec3(0.62, 0.48, 0.95),
       fract(aSeed * 7.31)
     );
     vec3 tinted = mix(aColor, starTint, mix(0.24, 0.06, isBridge));
     vec3 morphed = mix(starTint, tinted, smoothstep(0.18, 0.72, assemble));
 
-    vColor = mix(morphed, vec3(0.45, 0.74, 1.0), converge * 0.55);
+    vColor = mix(morphed, vec3(0.68, 0.56, 0.95), converge * 0.55);
     float enterAlpha = mix(0.45, 1.0, smoothstep(0.03, 0.4, assemble));
     vAlpha = aAlpha * enterAlpha * dimFactor * (1.0 - smoothstep(0.72, 1.0, converge) * 0.45);
     vHighlight = mix(0.0, isActive, hasActive);

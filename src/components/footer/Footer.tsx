@@ -17,12 +17,12 @@ export function Footer() {
     <footer
       id="archive-footer"
       data-theme="dark"
-      className="theme-dark relative flex flex-col justify-between overflow-x-clip bg-[#070709] pb-[calc(var(--nav-collapsed-height)+var(--nav-bottom-offset))] pt-12 text-[#F4F3EF] sm:pt-20"
+      className="theme-dark atmosphere-footer relative flex flex-col justify-between overflow-x-clip bg-[var(--surface-dark)] pb-[calc(var(--nav-collapsed-height)+var(--nav-bottom-offset))] pt-12 text-[var(--ink-dark)] sm:pt-20"
     >
       <Container className="flex flex-1 flex-col">
         {/* Introductory label */}
         <div className="mb-8 flex items-center justify-between gap-4 sm:mb-12">
-          <p className="font-mono text-[12px] text-[#60a5fa]">
+          <p className="font-mono text-[12px] text-[var(--accent-violet-bright)]">
             That&apos;s a wrap
           </p>
           <span

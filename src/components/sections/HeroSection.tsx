@@ -84,13 +84,10 @@ export function HeroSection() {
         aria-labelledby="hero-heading"
         className="relative flex min-h-svh flex-col justify-center overflow-hidden bg-[#080808] text-[#F4F3EF]"
       >
-        {/* Hero background image */}
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          src="/images/hero-bg.webp"
-          alt=""
+        {/* Galaxy Dreams CSS atmosphere (replaces hero-bg.webp) */}
+        <div
           aria-hidden="true"
-          className="pointer-events-none absolute inset-0 z-0 h-full w-full object-cover object-center opacity-85"
+          className="atmosphere-hero pointer-events-none absolute inset-0 z-0"
         />
 
         {/* Subtle monochrome film grain overlay */}

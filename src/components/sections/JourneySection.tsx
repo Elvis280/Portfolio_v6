@@ -431,7 +431,7 @@ export function JourneySection() {
               style={{ opacity: 0, visibility: "hidden" }}
             >
               <div className="max-w-3xl">
-                <p className="font-mono text-[12px] text-[#60a5fa]">
+                <p className="font-mono text-[12px] text-[var(--accent-violet-bright)]">
                   03 / The journey
                 </p>
                 <h2
@@ -472,12 +472,12 @@ export function JourneySection() {
               style={{ opacity: 0, visibility: "hidden" }}
             >
               <div className="max-w-3xl">
-                <p className="font-mono text-[12px] text-[#60a5fa]">
+                <p className="font-mono text-[12px] text-[var(--accent-violet-bright)]">
                   To be continued
                 </p>
-                <h3 className="mt-4 text-[clamp(2.4rem,5.4vw,4.75rem)] font-normal leading-[1.02] tracking-[-0.03em] text-[#F4F3EF]">
+                <h3 className="mt-4 text-[clamp(2.4rem,5.4vw,4.75rem)] font-normal leading-[1.02] tracking-[-0.03em] text-[var(--ink-dark)]">
                   The journey{" "}
-                  <span className="font-medium text-[#60a5fa]">continues</span>
+                  <span className="font-medium text-[var(--accent-violet-bright)]">continues</span>
                 </h3>
                 <p className="mx-auto mt-4 max-w-xl text-[15px] leading-relaxed text-[#F4F3EF]/72 sm:text-base">
                   Many more chapters, ideas, and things yet to come
@@ -503,7 +503,7 @@ export function JourneySection() {
               className="pointer-events-none absolute left-1/2 top-1/2 z-[23] h-[520px] w-[520px] rounded-full opacity-0 blur-3xl will-change-[opacity,transform]"
               style={{
                 background:
-                  "radial-gradient(circle at center, rgba(224,242,255,0.68) 0%, rgba(0,163,255,0.3) 34%, rgba(8,123,255,0.08) 62%, transparent 80%)",
+                  "radial-gradient(circle at center in oklch, oklch(0.68 0.16 296 / 0.56) 0%, oklch(0.5 0.2 292 / 0.26) 36%, oklch(0.28 0.08 268 / 0.1) 62%, transparent 80%)",
                 transform: "translate3d(-50%, -50%, 0) scale(0.75)",
               }}
             />

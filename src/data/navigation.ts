@@ -48,7 +48,7 @@ export const SECTION_THEME_MAP: Record<string, "dark" | "light"> = {
   about: "dark",
   work: "dark",
   "additional-work": "dark",
-  toolbox: "light",
+  toolbox: "dark",
   journey: "dark",
   contact: "dark",
   "archive-footer": "dark",

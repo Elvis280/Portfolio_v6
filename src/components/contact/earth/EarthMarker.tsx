@@ -87,7 +87,7 @@ export function EarthMarker({
 
     const lineGeom = new THREE.BufferGeometry().setFromPoints([sPos, tPos]);
     const lineMat = new THREE.LineBasicMaterial({
-      color: new THREE.Color("#00A3FF"),
+      color: new THREE.Color("#a78bfa"),
       transparent: true,
       opacity: 0.78,
       depthWrite: false,
@@ -129,11 +129,11 @@ export function EarthMarker({
           />
         </mesh>
 
-        {/* Soft electric-blue core halo */}
+        {/* Soft cosmic-violet core halo */}
         <mesh>
           <circleGeometry args={[0.072, 24]} />
           <meshBasicMaterial
-            color="#00A3FF"
+            color="#a78bfa"
             transparent
             opacity={0.45}
             depthWrite={false}
@@ -144,7 +144,7 @@ export function EarthMarker({
         <mesh ref={ring1Ref}>
           <ringGeometry args={[0.052, 0.068, 36]} />
           <meshBasicMaterial
-            color="#00A3FF"
+            color="#c4b5fd"
             transparent
             opacity={0.65}
             side={THREE.DoubleSide}
@@ -156,7 +156,7 @@ export function EarthMarker({
         <mesh ref={ring2Ref}>
           <ringGeometry args={[0.052, 0.066, 36]} />
           <meshBasicMaterial
-            color="#087BFF"
+            color="#8b5cf6"
             transparent
             opacity={0.45}
             side={THREE.DoubleSide}
@@ -177,17 +177,17 @@ export function EarthMarker({
         >
           <div
             ref={labelRef}
-            className="flex items-center gap-2 whitespace-nowrap rounded-md border border-[#087BFF]/42 bg-[#05070B]/82 px-2.5 py-1 backdrop-blur-md"
+            className="flex items-center gap-2 whitespace-nowrap rounded-md border border-[#a78bfa]/42 bg-[#070709]/85 px-2.5 py-1 backdrop-blur-md"
           >
             <span
               aria-hidden="true"
-              className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#00A3FF]"
+              className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#c4b5fd]"
             />
             <span className="flex flex-col leading-tight">
-              <span className="font-mono text-[9.5px] font-semibold uppercase tracking-[0.14em] text-[#E8EDF5]">
+              <span className="font-mono text-[9.5px] font-semibold uppercase tracking-[0.14em] text-[#f2f1ed]">
                 {LUCKNOW.label}
               </span>
-              <span className="font-mono text-[8px] uppercase tracking-[0.18em] text-[#00A3FF]/90">
+              <span className="font-mono text-[8px] uppercase tracking-[0.18em] text-[#c4b5fd]/90">
                 {LUCKNOW.subtitle}
               </span>
             </span>

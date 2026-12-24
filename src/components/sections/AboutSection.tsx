@@ -209,7 +209,7 @@ export function AboutSection() {
                   id="about-heading"
                   className="mt-7 text-[clamp(2.35rem,4.6vw,4.15rem)] font-medium leading-[0.98] tracking-[-0.035em] text-[#F4F3EF]"
                 >
-                  Devansh Sharma<span className="text-[#398BFF]">.</span>
+                  Devansh Sharma<span className="text-[var(--accent-violet)]">.</span>
                 </h2>
 
                 <p className="mt-3 text-sm text-[#F4F3EF]/72 sm:text-[15px]">
@@ -259,7 +259,7 @@ export function AboutSection() {
                 <div className="mt-8">
                   <a
                     href="#work"
-                    className="inline-flex items-center gap-2 rounded-lg border border-[#398BFF]/65 bg-[#398BFF]/12 px-5 py-2.5 text-sm font-medium text-[#dcebff] transition-colors duration-150 hover:border-[#7cb5ff] hover:bg-[#398BFF]/22 hover:text-white"
+                    className="inline-flex items-center gap-2 rounded-lg border border-[var(--accent-violet)]/55 bg-[var(--accent-violet-soft)] px-5 py-2.5 text-sm font-medium text-[var(--ink-dark)] transition-colors duration-150 hover:border-[var(--accent-violet-bright)] hover:bg-[var(--gd-05-plum)]/75 hover:text-white"
                   >
                     <span>Explore my work</span>
                     <ArrowUpRight className="h-4 w-4" strokeWidth={1.5} aria-hidden="true" />

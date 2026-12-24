@@ -1,66 +1,116 @@
 /* ==========================================================================
-   The Digital Archive — Centralized Design Tokens
-   Experimental Editorial / Interactive Digital Exhibition
+   The Digital Archive — Galaxy Dreams Centralized Design Tokens
+   Obsidian Foundation + Midnight Navy + Cosmic Violet System
    ========================================================================== */
 
 :root {
-  /* --- Raw Palette: Dark Environment (Obsidian, OKLCH) --- */
-  --surface-dark: oklch(0.125 0.006 262);
-  --surface-dark-elevated: oklch(0.165 0.01 262);
-  --ink-dark: oklch(0.955 0.006 95);
-  --ink-dark-muted: oklch(0.955 0.006 95 / 0.66);
-  --ink-dark-subtle: oklch(0.955 0.006 95 / 0.44);
-  --border-dark: oklch(0.955 0.006 95 / 0.14);
-  --border-dark-strong: oklch(0.955 0.006 95 / 0.3);
-  --accent-electric: oklch(0.62 0.214 259);
-  --accent-electric-bright: oklch(0.715 0.16 254);
-  --accent-electric-soft: oklch(0.62 0.214 259 / 0.14);
+  /* --- Galaxy Dreams Reference Stops (OKLCH) --- */
+  /* 01: Purple -> Soft Pink (supporting atmosphere) */
+  --gd-01-purple: oklch(0.46 0.19 298);
+  --gd-01-pink: oklch(0.72 0.11 338);
 
-  /* --- Raw Palette: Light Environment (Warm Off-White, OKLCH) --- */
-  --surface-light: oklch(0.955 0.012 86);
-  --surface-light-elevated: oklch(0.915 0.016 84);
-  --ink-light: oklch(0.18 0.005 262);
-  --ink-light-muted: oklch(0.18 0.005 262 / 0.68);
-  --ink-light-subtle: oklch(0.18 0.005 262 / 0.48);
-  --border-light: oklch(0.18 0.005 262 / 0.14);
-  --border-light-strong: oklch(0.18 0.005 262 / 0.3);
-  --accent-peach: oklch(0.69 0.095 45);
-  --accent-peach-soft: oklch(0.69 0.095 45 / 0.18);
-  --accent-blue-detail: oklch(0.55 0.22 263);
+  /* 02: Slate Blue -> Teal (supporting atmosphere) */
+  --gd-02-slate: oklch(0.38 0.08 248);
+  --gd-02-teal: oklch(0.5 0.085 208);
 
-  /* --- Perceptually Smooth OKLCH Gradients --- */
-  --gradient-obsidian: linear-gradient(
+  /* 03: Deep Midnight Navy (primary environmental identity) */
+  --gd-03-void: oklch(0.125 0.006 268); /* #070709 obsidian foundation */
+  --gd-03-midnight: oklch(0.175 0.042 268);
+  --gd-03-navy: oklch(0.245 0.068 265);
+
+  /* 04: Vibrant Violet -> Intense Purple (primary signature accent) */
+  --gd-04-violet: oklch(0.6 0.22 292);
+  --gd-04-purple: oklch(0.49 0.24 298);
+  --gd-04-bright: oklch(0.72 0.16 296);
+
+  /* 05: Dark Plum -> Muted Lavender (supporting secondary lighting) */
+  --gd-05-plum: oklch(0.24 0.075 312);
+  --gd-05-lavender: oklch(0.74 0.09 306);
+
+  /* --- Reusable Galaxy Dreams Gradient Compositions --- */
+  --gradient-gd-01: linear-gradient(
+    135deg in oklch,
+    var(--gd-01-purple) 0%,
+    var(--gd-01-pink) 100%
+  );
+  --gradient-gd-02: linear-gradient(
+    135deg in oklch,
+    var(--gd-02-slate) 0%,
+    var(--gd-02-teal) 100%
+  );
+  --gradient-gd-03: linear-gradient(
     180deg in oklch,
-    oklch(0.125 0.006 262) 0%,
-    oklch(0.145 0.012 260) 50%,
-    oklch(0.115 0.008 264) 100%
+    var(--gd-03-void) 0%,
+    var(--gd-03-midnight) 52%,
+    oklch(0.14 0.025 270) 100%
+  );
+  --gradient-gd-04: linear-gradient(
+    130deg in oklch,
+    var(--gd-04-violet) 0%,
+    var(--gd-04-purple) 100%
+  );
+  --gradient-gd-05: linear-gradient(
+    145deg in oklch,
+    var(--gd-05-plum) 0%,
+    oklch(0.32 0.06 306) 60%,
+    var(--gd-03-midnight) 100%
   );
   --gradient-surface-dark: linear-gradient(
-    145deg in oklch,
-    oklch(0.175 0.012 262) 0%,
-    oklch(0.14 0.008 262) 100%
-  );
-  --gradient-accent-electric: linear-gradient(
-    120deg in oklch,
-    oklch(0.56 0.22 262) 0%,
-    oklch(0.66 0.19 252) 55%,
-    oklch(0.75 0.14 236) 100%
+    155deg in oklch,
+    oklch(0.18 0.032 272) 0%,
+    oklch(0.138 0.018 268) 100%
   );
 
-  /* --- Active Theme Defaults (Obsidian) --- */
+  /* --- Active Cosmic Surfaces, Text & Borders --- */
+  --surface-dark: var(--gd-03-void);
+  --surface-dark-elevated: oklch(0.165 0.028 270);
+  --ink-dark: oklch(0.955 0.008 88); /* Warm white primary text */
+  --ink-dark-muted: oklch(0.74 0.016 268); /* Cool gray secondary text */
+  --ink-dark-subtle: oklch(0.58 0.02 270);
+  --border-dark: oklch(0.955 0.008 88 / 0.12);
+  --border-dark-strong: oklch(0.74 0.09 306 / 0.34);
+
+  /* --- Signature Accents (Violet primary, Lavender/Pink secondary) --- */
+  --accent-violet: var(--gd-04-violet);
+  --accent-violet-bright: var(--gd-04-bright);
+  --accent-violet-soft: oklch(0.6 0.22 292 / 0.14);
+  --accent-lavender: var(--gd-05-lavender);
+  --accent-pink-muted: var(--gd-01-pink);
+  --accent-slate: var(--gd-02-slate);
+  --accent-teal: var(--gd-02-teal);
+
+  /* --- Atmospheric Lighting Glow Tokens --- */
+  --glow-violet: oklch(0.6 0.22 292 / 0.22);
+  --glow-lavender: oklch(0.74 0.09 306 / 0.14);
+  --glow-navy: oklch(0.28 0.08 266 / 0.32);
+  --glow-teal: oklch(0.5 0.085 208 / 0.12);
+
+  /* --- Particle & WebGL Palette Hex Mirrors (consumed by Three.js/canvas) --- */
+  --particle-core: #f3effa;
+  --particle-lavender: #c4b5fd;
+  --particle-violet: #8b5cf6;
+  --particle-pink: #d8a7ca;
+  --particle-slate: #6e87ab;
+  --particle-teal: #5d9aa8;
+
+  /* --- Shadows --- */
+  --shadow-cosmic-card: 0 24px 64px oklch(0 0 0 / 0.72);
+  --shadow-cosmic-elevated: 0 18px 50px oklch(0 0 0 / 0.56);
+
+  /* --- Semantic Active Defaults --- */
   --bg: var(--surface-dark);
   --bg-elevated: var(--surface-dark-elevated);
   --fg: var(--ink-dark);
   --fg-muted: var(--ink-dark-muted);
   --fg-subtle: var(--ink-dark-subtle);
-  --accent: var(--accent-electric);
-  --accent-soft: var(--accent-electric-soft);
-  --accent-secondary: var(--accent-electric-bright);
+  --accent: var(--accent-violet);
+  --accent-soft: var(--accent-violet-soft);
+  --accent-secondary: var(--accent-violet-bright);
   --border: var(--border-dark);
   --border-strong: var(--border-dark-strong);
-  --focus-ring: var(--accent-electric-bright);
+  --focus-ring: var(--accent-violet-bright);
 
-  /* --- Typography Scale --- */
+  /* --- Typography Scale (preserved) --- */
   --text-display: clamp(3.1rem, 10.5vw, 9.75rem);
   --text-hero: clamp(2.5rem, 6.2vw, 5.75rem);
   --text-section: clamp(2.1rem, 5vw, 4.75rem);
@@ -115,20 +165,20 @@
   --nav-max-width: 680px;
   --nav-clearance: calc(var(--nav-collapsed-height) + var(--nav-bottom-offset) + 3.25rem);
 
-  /* --- Navigation Glass Tokens (Dark Surface Default, OKLCH) --- */
-  --nav-bg: oklch(0.155 0.008 262 / 0.38);
+  /* --- Navigation Glass Tokens (Midnight Dark) --- */
+  --nav-bg: oklch(0.16 0.025 270 / 0.48);
   --nav-panel-bg: oklch(1 0 0 / 0.035);
-  --nav-panel-border: oklch(1 0 0 / 0.07);
-  --nav-border: oklch(0.955 0.006 95 / 0.16);
-  --nav-divider: oklch(0.955 0.006 95 / 0.14);
-  --nav-fg: oklch(0.955 0.006 95);
-  --nav-fg-muted: oklch(0.955 0.006 95 / 0.66);
+  --nav-panel-border: oklch(0.74 0.09 306 / 0.12);
+  --nav-border: oklch(0.74 0.09 306 / 0.18);
+  --nav-divider: oklch(0.955 0.008 88 / 0.12);
+  --nav-fg: var(--ink-dark);
+  --nav-fg-muted: var(--ink-dark-muted);
   --nav-fg-hover: oklch(0.99 0 0);
-  --nav-chip-bg: oklch(1 0 0 / 0.06);
-  --nav-chip-bg-hover: oklch(1 0 0 / 0.13);
-  --nav-chip-border: oklch(0.955 0.006 95 / 0.16);
-  --nav-chip-border-hover: oklch(0.955 0.006 95 / 0.44);
-  --nav-shadow: 0 18px 50px oklch(0 0 0 / 0.42);
+  --nav-chip-bg: oklch(0.6 0.22 292 / 0.08);
+  --nav-chip-bg-hover: oklch(0.6 0.22 292 / 0.18);
+  --nav-chip-border: oklch(0.74 0.09 306 / 0.18);
+  --nav-chip-border-hover: oklch(0.72 0.16 296 / 0.5);
+  --nav-shadow: var(--shadow-cosmic-elevated);
 }
 
 /* --- Section Theme Scopes --- */
@@ -138,45 +188,29 @@
   --fg: var(--ink-dark);
   --fg-muted: var(--ink-dark-muted);
   --fg-subtle: var(--ink-dark-subtle);
-  --accent: var(--accent-electric);
-  --accent-soft: var(--accent-electric-soft);
-  --accent-secondary: var(--accent-electric-bright);
+  --accent: var(--accent-violet);
+  --accent-soft: var(--accent-violet-soft);
+  --accent-secondary: var(--accent-violet-bright);
   --border: var(--border-dark);
   --border-strong: var(--border-dark-strong);
-  --focus-ring: var(--accent-electric-bright);
+  --focus-ring: var(--accent-violet-bright);
   background-color: var(--bg);
   color: var(--fg);
 }
 
-.theme-light {
-  --bg: var(--surface-light);
-  --bg-elevated: var(--surface-light-elevated);
-  --fg: var(--ink-light);
-  --fg-muted: var(--ink-light-muted);
-  --fg-subtle: var(--ink-light-subtle);
-  --accent: var(--accent-peach);
-  --accent-soft: var(--accent-peach-soft);
-  --accent-secondary: var(--accent-blue-detail);
-  --border: var(--border-light);
-  --border-strong: var(--border-light-strong);
-  --focus-ring: var(--accent-blue-detail);
-  background-color: var(--bg);
-  color: var(--fg);
-}
-
-/* --- Navigation Glass Adaptation (OKLCH) --- */
+/* --- Navigation Glass Adaptation (Light Fallback Retained Safely) --- */
 [data-nav-theme="light"] {
-  --nav-bg: oklch(0.955 0.012 86 / 0.44);
-  --nav-panel-bg: oklch(0.18 0.005 262 / 0.03);
-  --nav-panel-border: oklch(0.18 0.005 262 / 0.07);
-  --nav-border: oklch(0.18 0.005 262 / 0.14);
-  --nav-divider: oklch(0.18 0.005 262 / 0.14);
-  --nav-fg: oklch(0.18 0.005 262);
-  --nav-fg-muted: oklch(0.18 0.005 262 / 0.68);
+  --nav-bg: oklch(0.955 0.008 88 / 0.44);
+  --nav-panel-bg: oklch(0.18 0.02 270 / 0.04);
+  --nav-panel-border: oklch(0.18 0.02 270 / 0.08);
+  --nav-border: oklch(0.18 0.02 270 / 0.14);
+  --nav-divider: oklch(0.18 0.02 270 / 0.14);
+  --nav-fg: oklch(0.18 0.02 270);
+  --nav-fg-muted: oklch(0.18 0.02 270 / 0.68);
   --nav-fg-hover: oklch(0.08 0 0);
-  --nav-chip-bg: oklch(0.18 0.005 262 / 0.05);
-  --nav-chip-bg-hover: oklch(0.18 0.005 262 / 0.1);
-  --nav-chip-border: oklch(0.18 0.005 262 / 0.14);
-  --nav-chip-border-hover: oklch(0.18 0.005 262 / 0.38);
-  --nav-shadow: 0 18px 50px oklch(0.18 0.005 262 / 0.14);
+  --nav-chip-bg: oklch(0.18 0.02 270 / 0.05);
+  --nav-chip-bg-hover: oklch(0.18 0.02 270 / 0.1);
+  --nav-chip-border: oklch(0.18 0.02 270 / 0.14);
+  --nav-chip-border-hover: oklch(0.49 0.24 298 / 0.4);
+  --nav-shadow: 0 18px 50px oklch(0.18 0.02 270 / 0.14);
 }

@@ -133,19 +133,19 @@ export function HyperspaceScene({
       aria-hidden="true"
       className="pointer-events-none relative h-full w-full overflow-hidden bg-[#04060b]"
     >
-      {/* Subtle dark navy / electric-blue atmospheric vanishing point glow */}
+          {/* Subtle midnight navy / cosmic violet atmospheric vanishing point glow */}
       <div
         className="absolute inset-0 z-0"
         style={{
           background:
-            "radial-gradient(ellipse 48% 42% at 50% 50%, rgba(86, 152, 255, 0.16) 0%, rgba(28, 60, 128, 0.1) 34%, rgba(5, 8, 15, 0.84) 70%, #04060b 100%)",
+            "radial-gradient(ellipse 48% 42% at 50% 50% in oklch, oklch(0.42 0.16 292 / 0.18) 0%, oklch(0.2 0.055 268 / 0.22) 38%, oklch(0.11 0.015 268 / 0.88) 72%, #04060b 100%)",
         }}
       />
 
       {/* Hero's Galaxy WebGL2 starfield driven into hyperspace */}
       <div className="relative z-[1] h-full w-full">
         <DynamicGalaxy
-          starColors={["#f4f7ff", "#dbeafe", "#93c5fd", "#60a5fa"]}
+          starColors={["#f3effa", "#d8cff2", "#a78bfa", "#8b5cf6"]}
           density={simplified ? 0.7 : 1.0}
           glowIntensity={simplified ? 0.28 : 0.34}
           starSize={1.05}
